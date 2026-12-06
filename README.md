@@ -149,4 +149,3 @@ Gagan Sai Eashwar
 Cybersecurity | Application Security | API Security
 
 **Project:** Cybersecurity Secure API  
-**Purpose:** Cybersecurity Technical Assessment
